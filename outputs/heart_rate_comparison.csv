@@ -1,0 +1,9 @@
+Metric,Optical signal,Video signal
+FFT heart rate (BPM),55.147058964457955,71.86985728545605
+Peak detection heart rate (BPM),55.527277775207075,71.94755442846736
+Absolute difference (BPM),0.38021881074912045,0.07769714301130648
+Relative difference (%),0.6894634417298117,0.10810810810811178
+Number of detected peaks,27.0,73.0
+Mean inter-peak interval (s),1.08055,0.8339407847372211
+Interval standard deviation (s),0.06004479257508203,0.033357631389488836
+Interval CV (%),5.556873127118785,3.9999999999999987

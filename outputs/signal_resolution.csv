@@ -1,0 +1,7 @@
+Metric,Optical signal,Video signal
+Number of samples,913.0,1852.0
+Sampling frequency (Hz),29.96980049675602,29.97814767852807
+Recording length N/fs (s),30.46399992214912,61.778333333333336
+Frequency resolution (Hz),0.03282563033598688,0.016186904794021635
+Heart rate bin spacing (BPM),1.9695378201592126,0.9712142876412982
+Temporal sampling interval (s),0.033366922149122805,0.03335763138948884

@@ -1,0 +1,63 @@
+Signal,Parameter,Parameter value,Heart rate (BPM),Number of peaks,Absolute HR change (BPM)
+Optical,Prominence factor,0.1,55.2356208381494,28,0.2916569370576738
+Optical,Prominence factor,0.2,55.2356208381494,28,0.2916569370576738
+Optical,Prominence factor,0.3,55.2356208381494,28,0.2916569370576738
+Optical,Prominence factor,0.4,55.527277775207075,27,0.0
+Optical,Prominence factor,0.5,55.527277775207075,27,0.0
+Optical,Prominence factor,0.6,55.527277775207075,27,0.0
+Optical,Prominence factor,0.7,55.527277775207075,27,0.0
+Optical,Prominence factor,0.7999999999999999,55.527277775207075,27,0.0
+Optical,Prominence factor,0.8999999999999999,55.527277775207075,27,0.0
+Optical,Prominence factor,0.9999999999999999,55.527277775207075,27,0.0
+Optical,Prominence factor,1.0999999999999999,55.527277775207075,27,0.0
+Optical,Prominence factor,1.2,55.527277775207075,27,0.0
+Optical,Prominence factor,1.3,55.527277775207075,27,0.0
+Optical,Prominence factor,1.4,55.527277775207075,27,0.0
+Optical,Prominence factor,1.5,55.527277775207075,27,0.0
+Optical,Maximum heart rate,90.0,55.527277775207075,27,0.0
+Optical,Maximum heart rate,100.0,55.527277775207075,27,0.0
+Optical,Maximum heart rate,110.0,55.527277775207075,27,0.0
+Optical,Maximum heart rate,120.0,55.527277775207075,27,0.0
+Optical,Maximum heart rate,130.0,55.527277775207075,27,0.0
+Optical,Maximum heart rate,140.0,55.527277775207075,27,0.0
+Optical,Maximum heart rate,150.0,55.527277775207075,27,0.0
+Optical,Maximum heart rate,160.0,55.527277775207075,27,0.0
+Optical,Maximum heart rate,170.0,55.527277775207075,27,0.0
+Optical,Maximum heart rate,180.0,55.527277775207075,27,0.0
+Optical,Maximum heart rate,190.0,55.527277775207075,27,0.0
+Optical,Maximum heart rate,200.0,55.527277775207075,27,0.0
+Optical,Maximum heart rate,210.0,55.527277775207075,27,0.0
+Optical,Maximum heart rate,220.0,55.527277775207075,27,0.0
+Optical,Maximum heart rate,230.0,55.527277775207075,27,0.0
+Optical,Maximum heart rate,240.0,55.527277775207075,27,0.0
+Video,Prominence factor,0.1,71.94755442846736,73,0.0
+Video,Prominence factor,0.2,71.94755442846736,73,0.0
+Video,Prominence factor,0.3,71.94755442846736,73,0.0
+Video,Prominence factor,0.4,71.94755442846736,73,0.0
+Video,Prominence factor,0.5,71.94755442846736,73,0.0
+Video,Prominence factor,0.6,71.94755442846736,73,0.0
+Video,Prominence factor,0.7,71.94755442846736,73,0.0
+Video,Prominence factor,0.7999999999999999,71.94755442846736,73,0.0
+Video,Prominence factor,0.8999999999999999,71.94755442846736,73,0.0
+Video,Prominence factor,0.9999999999999999,71.94755442846736,73,0.0
+Video,Prominence factor,1.0999999999999999,71.94755442846736,73,0.0
+Video,Prominence factor,1.2,71.94755442846736,73,0.0
+Video,Prominence factor,1.3,71.94755442846736,73,0.0
+Video,Prominence factor,1.4,71.94755442846736,73,0.0
+Video,Prominence factor,1.5,71.94755442846736,73,0.0
+Video,Maximum heart rate,90.0,71.94755442846736,73,0.0
+Video,Maximum heart rate,100.0,71.94755442846736,73,0.0
+Video,Maximum heart rate,110.0,71.94755442846736,73,0.0
+Video,Maximum heart rate,120.0,71.94755442846736,73,0.0
+Video,Maximum heart rate,130.0,71.94755442846736,73,0.0
+Video,Maximum heart rate,140.0,71.94755442846736,73,0.0
+Video,Maximum heart rate,150.0,71.94755442846736,73,0.0
+Video,Maximum heart rate,160.0,71.94755442846736,73,0.0
+Video,Maximum heart rate,170.0,71.94755442846736,73,0.0
+Video,Maximum heart rate,180.0,71.94755442846736,73,0.0
+Video,Maximum heart rate,190.0,71.94755442846736,73,0.0
+Video,Maximum heart rate,200.0,71.94755442846736,73,0.0
+Video,Maximum heart rate,210.0,71.94755442846736,73,0.0
+Video,Maximum heart rate,220.0,71.94755442846736,73,0.0
+Video,Maximum heart rate,230.0,71.94755442846736,73,0.0
+Video,Maximum heart rate,240.0,71.94755442846736,73,0.0

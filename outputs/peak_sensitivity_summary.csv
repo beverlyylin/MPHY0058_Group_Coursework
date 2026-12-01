@@ -1,0 +1,5 @@
+Signal,Parameter,min_hr,max_hr,min_peaks,max_peaks,max_hr_change,valid_estimates,total_tests,hr_range,failed_estimates
+Optical,Maximum heart rate,55.527277775207075,55.527277775207075,27,27,0.0,16,16,0.0,0
+Optical,Prominence factor,55.2356208381494,55.527277775207075,27,28,0.2916569370576738,15,15,0.2916569370576738,0
+Video,Maximum heart rate,71.94755442846736,71.94755442846736,73,73,0.0,16,16,0.0,0
+Video,Prominence factor,71.94755442846736,71.94755442846736,73,73,0.0,15,15,0.0,0
